@@ -1,0 +1,1 @@
+# panel-de-gestion-de-inventario
